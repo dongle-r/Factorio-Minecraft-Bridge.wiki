@@ -5,4 +5,4 @@
 
 ### Step 1: Downloads
 
-**OPTIONAL**[Facotrio, Non-steam version **VERSION 0.16.51 (alpha, stable)**](https://www.factorio.com/download) (You can download by signing into Steam through the site.) can be run in command-line with the parameters for RCON.
+**OPTIONAL:** [Facotrio, Non-steam version **VERSION 0.16.51 (alpha, stable)**](https://www.factorio.com/download) (You can download by signing into Steam through the site.) can be run in command-line with the parameters for RCON.
