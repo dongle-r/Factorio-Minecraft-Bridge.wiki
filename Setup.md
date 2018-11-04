@@ -1,7 +1,7 @@
 ## Setup Warning!
-**Follow ALL the steps below. Skipping steps could result in errors.**
+###Follow ALL the steps below. Skipping steps could result in errors.**
 
-### Pre-setup, to get a better understanding of why you are downloading certain things and doing certain things, I would suggest reading the [How's this work?](https://github.com/Creator256/Transfer-Chest/wiki/How's-this-work).
+**Pre-setup, to get a better understanding of why you are downloading certain things and doing certain things, I would suggest reading the [How's this work?](https://github.com/Creator256/Transfer-Chest/wiki/How's-this-work).**
 
 ### Step 1: Downloads
 
