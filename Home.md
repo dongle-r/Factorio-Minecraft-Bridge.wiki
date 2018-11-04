@@ -1,0 +1,1 @@
+Welcome to the Wiki. You can find the setup for entire mod under the "Setup" header in the side bar.
