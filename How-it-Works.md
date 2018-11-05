@@ -30,7 +30,7 @@ Receiving chests in Minecraft function differently behind the scenes then the re
 The Receiving Manager is a block that contains the entity that is used to read in the data from the file and then insert the items into the right places. The receiving manager has access to the list of receiving chests in the world, and as it reads through the file looks at all the chests and attempts to insert the items into the appropriate chests. The insertion order for the chests is the following: Chests Locked to an Item Filter -> The First Empty Chest in the List -> The Next Empty Chest in the List. The last step the manager performs is clearing the data file so items are not repeatedly inserted.
 ***
 ## The Bridge Application
-The Bridge Application (I'll refer to it as the Bridge), is an intermediate piece of software that allows the two games to "communicate" with each other. The reason for the Bridge is because Factorio lacks the proper methods for I/O and writing the RCON connections and transferring within the Minecraft mod would mean a performance hit on the Minecraft side of things.
+The Bridge Application (I'll refer to it as the Bridge), is an intermediate piece of software written in C# that allows the two games to "communicate" with each other. The reason for the Bridge is because Factorio lacks the proper methods for I/O and writing the RCON connections and transferring within the Minecraft mod would mean a performance hit on the Minecraft side of things.
 ### Main Functions
 The Bridge serves to main purposes, the first is data gathering and distributing, the second is item remapping and handling.
 
@@ -42,4 +42,7 @@ The Minecraft directory is used to read and write the toFactorio.dat and fromFac
 ### Sending Data from the Bridge
 Sending Data from the Bridge is straight forward from Minecraft. Because all of the data is already read in and processed into its correct names and format, all that needs to be done is to simply write lines to the fromFactorio.dat file for the Minecraft mod to read and process. 
 
-Sending data to Factorio is a bit more of a challenge. The inability to read from any file means that we must use RCON connections to the server to issue remote.call commands that insert items directly into the receiving chests.
+Sending data to Factorio is a bit more of a challenge. The inability to read from any file means that we must use RCON connections to the server to issue remote.call commands that insert items directly into the receiving chests. To do the RCON connection, a library called [CoreRCON](https://github.com/ScottKaye/CoreRCON) is used for ease. Once the RCON connection is established, the ItemList for Factorio items is read and a string is generated to be sent out to the server. The string generation and sending can be found [Here in code](https://github.com/Creator256/Transfer-Chest/blob/109ebb270e424813b5ce419969b496a6cca20359/Bridge/Factorio_MC_Bridge/Factorio_MC_Bridge/Program.cs#L121). Factorio receives this command with the item name and count to insert, and finds the chest to insert it into.
+
+### Item Remapping
+The Bridge is responsible for mapping the item names and meta data of Minecraft to an opposing item name in Factorio. An item mappings file is maintained that contains all the 
