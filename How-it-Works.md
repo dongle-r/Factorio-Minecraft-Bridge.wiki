@@ -1,1 +1,2 @@
-How this works
+### The Factorio Side
+Modding in Factorio is done with a Lua API that allows mods to hook into game functions and create new objects. Unfortunately, the libraries for both IO and HTTP file serving are disable within the API because Factorio is a deterministic game, and allowing mods to read and write independently would create de-syncs between games. The only function that Factorio provides for writing out to file is `game.write_file(filename, string to write)`, which writes files by default to the script-output folder in Factorio user data directory. 
