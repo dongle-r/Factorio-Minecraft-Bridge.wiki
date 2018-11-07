@@ -45,3 +45,29 @@ In the Release.X.X.X.zip folder, there is a main folder that contains all the fi
 
 **Running a Factorio Server through the command-line is a **CRUCIAL** part because RCON commands and options are only available at the moment through the command-line.**
 
+1. Find the location of the factorio.exe, either in the non-steam version or the steam version. The steam version is located in "C\Program Files (x86)\Steam\steamapps\common\Factorio\bin\x64\" and the non-steam version is located in "LOCATION OF NON-STEAM VERSION\Factorio\bin\x64\".
+2. In the directory with factorio.exe, either create a new startServer.bat script, or copy the startServer.bat file provided with the Release download, located in "Release X.X.X\Server Start Script".
+3. In the startServer.bat, there is a couple of needed lines to start the server, give it a save, and then make use of the proper RCON features to allow the Bridge Application to connect. The launch options for the command-line can be found [HERE](https://wiki.factorio.com/Console) under the Command Line Parameters heading. The script I am using reads as:
+
+`start /wait factorio.exe --start-server D:\Users\Transfer_Chest\Factorio_0.16.51\bin\x64\saves\_world_save.zip --bind 127.0.0.1:30000 --rcon-port 25525 --rcon-password test
+pause`
+
+`start /wait factorio.exe --start-server` is the basic way to start a server from command-line.
+
+The next option, `D:\Users\Transfer_Chest\Factorio_0.16.51\bin\x64\saves\_world_save.zip` is an already saved game. **You must point this to a save you have already created or you can replace this line with `--create FILENAME`** and this will generate a new map with the default settings. If you would like to generate a map in Factorio, and copy and paste the zip into a location and specify the location to the startServer, that will work as well.
+
+The following options `--bind 127.0.0.1:30000` is forcing the server to use a specified IP address and port number. This allows the Bridge Application to know where to connect to. **NOTE: This will be the IP used when the Bridge Application asks for it when generating the settings. Do not include the port number, just the IP Address. These must match for the Bridge Application to function.**
+
+Options `--rcon-port 25525 and --rcon-password test` are the start parameters for the use of RCON. The 25525 and test can be changed to a preferred port number and password, but the port number must be 5 numbers. **NOTE: This port number and password will be the rcon port number and rcon password used when the Bridge Application asks for it when generating the settings. These must match for the Bridge Application to function.** 
+ 
+The final `pause` is simply to keep the console open when the program exits, to ensure a clean exit.
+
+*** 
+
+## Final Notes
+* If there is plans to make use of this on a multiplayer server for both Minecraft and Factorio, the Bridge Application Minecraft and Factorio Locations should match the server locations for both games, rather than any client location. 
+
+* If the Item Mappings are changed with in the item_mappings.txt file, only the Bridge Application needs to be restarted for those changes to take effect.
+
+* Occasionally the Bridge Application will run into file collisions when attempting to read or write to file. I have tried to handle this issue best I can, and it should have no effect on the process, as it just waits for the file to be free. It will print an error to the console. 
+
