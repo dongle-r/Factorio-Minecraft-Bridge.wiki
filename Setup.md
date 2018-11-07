@@ -16,10 +16,15 @@
 In the Release.X.X.X.zip folder, there is a main folder that contains all the files you will need to setup this mod. I would recommend extracting the main folder out of the zip to somewhere accessible, as we will be using copying files and folders out of it. 
 ### Minecraft
 1. Using your preferred launcher or vanilla Minecraft, install Forge, and run the game once so Forge is setup properly. (Steps for installing Forge with Vanilla Minecraft can be found [HERE](https://minecraft.gamepedia.com/Mods/Installing_Forge_mods). The steps you are looking for are under the Forge Installer header.)
-2. After installing Forge, it is as simple as dragging the FMCBridge-X.X.X.jar file located in "Release X.X.X\Minecraft Mod" folder into the mods folder of the current Minecraft instance you created and installed Forge into. 
+2. After installing Forge, it is as simple as dragging the FMCBridge-X.X.X.jar file located in "Release X.X.X\Minecraft Mod" folder into the mods folder of the current Minecraft instance you created and installed Forge into. No further installation is needed. 
 
 ### Factorio
-1. Fac
+1. To install the Factorio mod, all that is needed is for the mod folder transfer-chest_X.X.X.zip located in "Release X.X.X\Factorio Mod" be moved into the mods located in the user's Factorio\mods directory. This directory can be found at "C:\Users\YOUR USERNAME\AppData\Roaming\Factorio\mods". This is all that needs to be done.
 
-
+### Bridge Application
+1. The Bridge Application comes pre-compiled as an executable that is ready to be run. It is located in the "Release X.X.X\Bridge Application" folder. 
+2. When the Bridge Application is run, it will prompt the user to enter either a "1" for setup of the settings folder, or nothing to continue with the boot process. On first run, or if no settings.json file is present, the application will run the first time setup and prompt user to input some settings. These settings are as follows:
+** Minecraft Location: ** - This is the root location of the Minecraft Directory.
+** Factorio Location: ** - This is the root location of the Factorio user data Directory. (Where the mod was installed to.)
+** IP Address of the Factorio Server ** - The Bridge Application uses this to determine where to makes its RCON connection to. More about the server is explained below.
 
