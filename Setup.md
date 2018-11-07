@@ -3,7 +3,23 @@
 
 **Pre-setup, to get a better understanding of why you are downloading certain things and doing certain things, I would suggest reading the [How's this work?](https://github.com/Creator256/Transfer-Chest/wiki/How's-this-work).**
 
+**Where you see .X.X.X indicates version numbers of a specific file or folder. These are subject to change in the future, but the start of the file name will remain the same. Example: Release.X.X.X.zip indicates a release for the project. A Release download may read Release.1.0.0.zip, this is the equivalent to Release.X.X.X.zip.**
+
 ### Step 1: Downloads
+* Factorio, version 0.16.51. Tested on experimental branch as well, both work fine.
+* Minecraft, version 1.12.2.
+* Forge, version 14.23.5.2768 and above, for Minecraft version 1.12.2. [Link here](https://files.minecraftforge.net/)
+* Latest release of this project, label as Release.X.X.X.zip, Found [HERE](https://github.com/Creator256/Transfer-Chest/releases). The zip contains the Minecraft Mod, the Factorio mod, the Bridge Application, and a sample StartServer script for starting a Factorio Server in command line.
+* **OPTIONAL:** [Factorio, Non-steam version **VERSION 0.16.51 (alpha, stable)**](https://www.factorio.com/download) (You can download by signing into Steam through the site.) can be run in command-line with the parameters for RCON.
+
+### Step 2: Installation
+In the Release.X.X.X.zip folder, there is a main folder that contains all the files you will need to setup this mod. I would recommend extracting the main folder out of the zip to somewhere accessible, as we will be using copying files and folders out of it. 
+### Minecraft
+1. Using your preferred launcher or vanilla Minecraft, install Forge, and run the game once so Forge is setup properly. (Steps for installing Forge with Vanilla Minecraft can be found [HERE](https://minecraft.gamepedia.com/Mods/Installing_Forge_mods). The steps you are looking for are under the Forge Installer header.)
+2. After installing Forge, it is as simple as dragging the FMCBridge-X.X.X.jar file located in "Release X.X.X\Minecraft Mod" folder into the mods folder of the current Minecraft instance you created and installed Forge into. 
+
+### Factorio
+1. Fac
 
 
-**OPTIONAL:** [Facotrio, Non-steam version **VERSION 0.16.51 (alpha, stable)**](https://www.factorio.com/download) (You can download by signing into Steam through the site.) can be run in command-line with the parameters for RCON.
+
