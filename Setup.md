@@ -40,11 +40,15 @@ In the Release.X.X.X.zip folder, there is a main folder that contains all the fi
 
 3. The Bridge Application will then continue its booting, reading the items from the item_mappings.txt file located in the same directory, and then begin transfer items.
 ***
-## The Factorio Server
+### The Factorio Server
 **The server can be started from both the normal steam located directory or from a separate version of the game if it was downloaded as the non-steam version. If you plan on hosting the server, and connecting from the same machine, the non-steam version is REQUIRED as two versions of the game cannot run on the same system.**
 
 **Running a Factorio Server through the command-line is a **CRUCIAL** part because RCON commands and options are only available at the moment through the command-line.**
 
+### Mod Install
+If you are choosing to use the non-steam version of Factorio, you must also install the mod on the server side. It is the same process as the local install, just using the Non-steam version mod's folder instead. 
+
+### Server Start Script
 1. Find the location of the factorio.exe, either in the non-steam version or the steam version. The steam version is located in "C\Program Files (x86)\Steam\steamapps\common\Factorio\bin\x64\" and the non-steam version is located in "LOCATION OF NON-STEAM VERSION\Factorio\bin\x64\".
 2. In the directory with factorio.exe, either create a new startServer.bat script, or copy the startServer.bat file provided with the Release download, located in "Release X.X.X\Server Start Script".
 3. In the startServer.bat, there is a couple of needed lines to start the server, give it a save, and then make use of the proper RCON features to allow the Bridge Application to connect. The launch options for the command-line can be found [HERE](https://wiki.factorio.com/Console) under the Command Line Parameters heading. The script I am using reads as:
