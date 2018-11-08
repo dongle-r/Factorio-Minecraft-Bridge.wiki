@@ -76,3 +76,6 @@ The final `pause` is simply to keep the console open when the program exits, to 
 
 * Occasionally the Bridge Application will run into file collisions when attempting to read or write to file. I have tried to handle this issue best I can, and it should have no effect on the process, as it just waits for the file to be free. It will print an error to the console. 
 
+* Please check the [FAQ Page](https://github.com/Creator256/Factorio-Minecraft-Bridge/wiki/FAQ) for common errors and issues that you may have.
+
+* For help with using the mod, please check the [Usage Page](https://github.com/Creator256/Factorio-Minecraft-Bridge/wiki/Usage)
