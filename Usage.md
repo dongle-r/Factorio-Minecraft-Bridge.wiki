@@ -27,6 +27,7 @@ The file called item_mappings, located in the same directory as the Bridge Appli
 The file format is very straight forward. Each item mapping should be placed on its own line. Lines can be commented out by place a '#' anywhere in the line, these lines will not be read by the Bridge application. To create a new item mapping, use the following format: minecraft:item_name|metadata=factorio_item_name. Even if the Minecraft item does not contain or use metadata, the metadata field must be included and set to 0. 
 
 Example of item without metadata, mapping iron ingots to iron plates: minecraft:iron_ingot|0=iron-plate
+
 Example of item with metadata, mapping red dye to pipes: minecraft:dye|1=pipe
 
 For a complete list of the item names in Factorio see [HERE](https://wiki.factorio.com/Data.raw).
