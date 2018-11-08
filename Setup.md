@@ -62,14 +62,13 @@ pause`
 
 The next option, `D:\Users\Transfer_Chest\Factorio_0.16.51\bin\x64\saves\_world_save.zip` is an already saved game. **You must point this to a save you have already created or you can replace this line with `--create FILENAME`** and this will generate a new map with the default settings. If you would like to generate a map in Factorio, and copy and paste the zip into a location and specify the location to the startServer, that will work as well.
 
-The following options `--bind 127.0.0.1:30000` is forcing the server to use a specified IP address and port number. This allows the Bridge Application to know where to connect to. **NOTE: This will be the IP used when the Bridge Application asks for it when generating the settings. Do not include the port number, just the IP Address. These must match for the Bridge Application to function.**
+The following options `--bind 127.0.0.1:30000` is forcing the server to use a specified IP address and port number. This allows the Bridge Application to know where to connect to. **NOTE: This will be the IP used when the Bridge Application asks for it when generating the settings. You do not need to include the port number in the Bridge Application, just the IP Address. These must match for the Bridge Application to function.**
 
 Options `--rcon-port 25525 and --rcon-password test` are the start parameters for the use of RCON. The 25525 and test can be changed to a preferred port number and password, but the port number must be 5 numbers. **NOTE: This port number and password will be the rcon port number and rcon password used when the Bridge Application asks for it when generating the settings. These must match for the Bridge Application to function.** 
  
 The final `pause` is simply to keep the console open when the program exits, to ensure a clean exit.
-
 *** 
-
+***
 ## Final Notes
 * If there is plans to make use of this on a multiplayer server for both Minecraft and Factorio, the Bridge Application Minecraft and Factorio Locations should match the server locations for both games, rather than any client location. 
 
