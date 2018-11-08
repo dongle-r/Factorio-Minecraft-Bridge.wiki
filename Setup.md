@@ -5,6 +5,8 @@
 
 **Where you see .X.X.X indicates version numbers of a specific file or folder. These are subject to change in the future, but the start of the file name will remain the same. Example: Release.X.X.X.zip indicates a release for the project. A Release download may read Release.1.0.0.zip, this is the equivalent to Release.X.X.X.zip.**
 
+## If you have problems with the installation, please feel free to head over to the Discord for more help. [Link Here](https://discordapp.com/invite/sBDYZB9)
+
 ### Step 1: Downloads
 * Factorio, version 0.16.51. Tested on experimental branch as well, both work fine.
 * Minecraft, version 1.12.2.
