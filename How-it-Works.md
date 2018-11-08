@@ -50,4 +50,6 @@ The Bridge is responsible for mapping the item names and metadata of Minecraft t
 An example mapping inside the item_mappings file is: `minecraft:iron_ingot|0=iron-plate` where the Minecraft item_name|metadata is mapped to the Factorio item_name. Because of the way the items are mapped, and to account for metadata, all Minecraft names must have attached metadata, even if it is 0.
 
 The major upside to using the Bridge application is that if an item is needed to be remapped or switch out for another item, the bridge is the only application that has to be restarted. Minecraft and Factorio can continued to be played and when the Bridge application is restarted, the items are remapped and sent over with the new item instead.
+
+Please check the [FAQ Page](https://github.com/Creator256/Factorio-Minecraft-Bridge/wiki/FAQ) for common errors and issues that you may have.
 ***
