@@ -34,6 +34,9 @@ For a complete list of the item names in Factorio see [HERE](https://wiki.factor
 
 I have included a command in Minecraft that will give you the name to use. Using `/itemData` while holding the item will print to chat the full item name and metadata. Use the entire name printed to console, as it will be what the Bridge Application is expecting. Example: While holding iron ingots, running `/itemData` will print to chat minecraft:iron_ingots|0.
 
+The above command will also work with modded items in Minecraft, printing out their fully qualified mapping name. I am working toward a command will allow the same in Factorio.
+
+
 
 
 
